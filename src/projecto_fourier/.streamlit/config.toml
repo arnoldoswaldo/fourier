@@ -1,0 +1,14 @@
+[theme]
+baseFontSize = 20
+
+[theme.light]
+primaryColor = "#c53948"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f2f6"
+textColor = "#2f2d2b"
+
+[theme.dark]
+primaryColor = "#cf4250"
+backgroundColor = "#171614"
+secondaryBackgroundColor = "#262730"
+textColor = "#edebe8"
