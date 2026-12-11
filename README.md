@@ -54,7 +54,7 @@ Este proyecto utiliza **[uv](https://docs.astral.sh/uv/)** para una gestión rá
 
 ### 1. Clonar el repositorio
 ```bash
-git clone <URL_DE_TU_REPOSITORIO>
+git clone https://github.com/arnoldoswaldo/fourier.git  
 cd fourier
 ```
 
